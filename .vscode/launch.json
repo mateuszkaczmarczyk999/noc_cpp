@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (LLDB) - Debug preset",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/debug/NatureOfCode",
+      "cwd": "${workspaceFolder}",
+      "args": [],
+      "preLaunchTask": "CMake: build (debug)"
+    },
+    {
+      "name": "Debug (LLDB) - Release preset",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/release/NatureOfCode",
+      "cwd": "${workspaceFolder}",
+      "args": []
+    }
+  ]
+}
